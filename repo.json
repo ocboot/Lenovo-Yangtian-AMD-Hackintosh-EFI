@@ -1,0 +1,36 @@
+{
+  "repo": "Lenovo-Yangtian-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Yangtian AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Yangtian AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "lenovo",
+    "yangtian"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Lenovo/扬天/YangTian S550 14ARE",
+      "slug": "lenovo-yangtian-s550-14are-efi",
+      "title_en": "Lenovo Yangtian S550 14ARE Ryzen",
+      "folder": "Lenovo-Yangtian-S550-14ARE-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/扬天/威6 V14 14ARE 15ARE",
+      "slug": "lenovo-yangtian-wei6-v14-v15-s550-are-efi",
+      "title_en": "Lenovo Yangtian V14 V15 S550 14ARE 15ARE",
+      "folder": "Lenovo-Yangtian-V14-V15-S550-14ARE-15ARE",
+      "version": "1.0.8"
+    }
+  ]
+}
