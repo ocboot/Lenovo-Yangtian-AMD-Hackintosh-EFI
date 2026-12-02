@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Lenovo Yangtian S550 14ARE Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S550-14ARE-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-s550-14are-efi/)
-- **Lenovo Yangtian V14 V15 S550 14ARE 15ARE** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V14-V15-S550-14ARE-15ARE-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-wei6-v14-v15-s550-are-efi/)
+- **Lenovo Yangtian S550 14ARE Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S550-14ARE-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-s550-14are-hackintosh-efi/)
+- **Lenovo Yangtian V14 V15 S550 14ARE 15ARE** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V14-V15-S550-14ARE-15ARE-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-wei6-v14-v15-s550-are-hackintosh-efi/)
 
 ## Installation Guide
 
